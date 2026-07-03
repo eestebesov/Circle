@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Circle.App.Pages.ShoppingPage"
+             Title="Shopping">
+    <VerticalStackLayout Margin="16" Spacing="8">
+        <Button Text="Add item" Clicked="OnAddClicked" />
+        <Button Text="Toggle first item" Clicked="OnToggleClicked" />
+        <CollectionView x:Name="ListView" />
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.Maui.Controls"
+             x:Class="Circle.App.Pages.InviteQrPage"
+             Title="Invite">
+    <VerticalStackLayout Padding="24" Spacing="12" HorizontalOptions="Center">
+        <zxing:BarcodeGeneratorView x:Name="QrGenerator" Format="QrCode" WidthRequest="250" HeightRequest="250" />
+        <Label x:Name="TokenLabel" HorizontalTextAlignment="Center" />
+    </VerticalStackLayout>
+</ContentPage>

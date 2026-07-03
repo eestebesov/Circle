@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Circle.App/Circle.App.csproj" />
+    <Project Path="src/Circle.Core/Circle.Core.csproj" />
+    <Project Path="src/Circle.LinkServer/Circle.LinkServer.csproj" />
+    <Project Path="src/Circle.P2P/Circle.P2P.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Circle.Core.Tests/Circle.Core.Tests.csproj" />
+  </Folder>
+</Solution>

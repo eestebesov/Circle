@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Circle.App.Pages.SchedulePage"
+             Title="Schedule">
+    <VerticalStackLayout>
+        <Button Text="Add event" Clicked="OnAddClicked" Margin="16" />
+        <CollectionView x:Name="EventsView" Margin="16" />
+    </VerticalStackLayout>
+</ContentPage>

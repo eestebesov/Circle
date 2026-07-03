@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Circle.App.Pages.HomePage"
+             Title="Circle">
+
+    <VerticalStackLayout Padding="24" Spacing="16">
+        <Label Text="Circle Family" FontSize="28" FontAttributes="Bold" />
+        <Label x:Name="StatusLabel" Text="..." />
+        <Label x:Name="GroupLabel" Text="..." />
+
+        <Button Text="Invite (QR)" Clicked="OnInviteClicked" />
+        <Button Text="Scan QR to Join" Clicked="OnScanClicked" />
+        <Button Text="Sync P2P" Clicked="OnSyncClicked" />
+        <Button Text="Check-in" Clicked="OnCheckInClicked" BackgroundColor="#4CAF50" TextColor="White" />
+        <Button Text="SOS" Clicked="OnSosClicked" BackgroundColor="#D32F2F" TextColor="White" />
+    </VerticalStackLayout>
+</ContentPage>

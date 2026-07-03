@@ -1,0 +1,6 @@
+@Circle.LinkServer_HostAddress = http://localhost:5220
+
+GET {{Circle.LinkServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

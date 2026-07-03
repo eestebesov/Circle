@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Circle.App.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:pages="clr-namespace:Circle.App.Pages"
+    Shell.FlyoutBehavior="Flyout"
+    Title="Circle">
+
+    <FlyoutItem Title="Home" Icon="dotnet_bot.png" Route="home">
+        <ShellContent ContentTemplate="{DataTemplate pages:HomePage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Groups" Route="groups">
+        <ShellContent ContentTemplate="{DataTemplate pages:GroupsPage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Schedule" Route="schedule">
+        <ShellContent ContentTemplate="{DataTemplate pages:SchedulePage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Chat" Route="chat">
+        <ShellContent ContentTemplate="{DataTemplate pages:ChatPage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Finance" Route="finance">
+        <ShellContent ContentTemplate="{DataTemplate pages:FinancePage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Receipts" Route="receipts">
+        <ShellContent ContentTemplate="{DataTemplate pages:ReceiptQueuePage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Shopping" Route="shopping">
+        <ShellContent ContentTemplate="{DataTemplate pages:ShoppingPage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Chores" Route="chores">
+        <ShellContent ContentTemplate="{DataTemplate pages:ChoresPage}" />
+    </FlyoutItem>
+
+    <ShellContent
+        Title="Invite QR"
+        Route="invite"
+        ContentTemplate="{DataTemplate pages:InviteQrPage}" />
+    <ShellContent
+        Title="Scan QR"
+        Route="scan"
+        ContentTemplate="{DataTemplate pages:ScanQrPage}" />
+
+</Shell>
